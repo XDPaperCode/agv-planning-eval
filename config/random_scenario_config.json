@@ -1,0 +1,49 @@
+{
+  "scenario": {
+    "use_random_scenario": true
+  },
+  "pset": {
+    "values": [
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+    ]
+  },
+  "random_scenario": {
+    "seed": 12,
+    "num_obstacles": 18,
+    "start_position": [
+      20.0,
+      20.0
+    ],
+    "target_position": [
+      280.0,
+      280.0
+    ],
+    "obstacle_prob_range": [
+      0.3,
+      0.7
+    ],
+    "n_maps": 200
+  },
+  "execution": {
+    "model_path": "models/proposed/sac_model.zip",
+    "device": "cuda",
+    "max_steps": 3600,
+    "out_dir": "results"
+  },
+  "visualization": {
+    "save_comparison_plot": true,
+    "show_final_plot": true,
+    "show_live_plot": true,
+    "live_update_interval": 5,
+    "obstacle_probability_display": "nominal"
+  }
+}
